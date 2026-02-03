@@ -1,0 +1,658 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.top_banner {
+    width: 100%;
+    background-color: #f0f1f4;
+    padding: 20px 100px;
+}
+
+.top_banner .container {
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.top_banner .container .detail {
+    margin-top: 5%;
+    margin-left: 20px;
+}
+
+.top_banner .container .detail h2 {
+    font-size: 50px;
+    margin-right: 45%;
+    margin-bottom: 20px;
+}
+
+.top_banner .container .detail .link {
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    color: black;
+    background-color: #fff;
+    transition: all 0.5s;
+}
+
+.top_banner .container .detail .link:hover {
+    background-color: #495f73;
+    color: #fff;
+}
+@media (max-width: 768px) {
+    .top_banner {
+        padding: 20px 30px; /* Reduce padding for smaller screens */
+    }
+
+    .top_banner .container {
+        flex-direction: column; /* Stack items vertically */
+        align-items: center; /* Center-align items */
+    }
+
+    .top_banner .container .detail {
+        margin-top: 10px; /* Reduce top margin */
+        margin-left: 0; /* Remove left margin */
+        text-align: center; /* Center-align text */
+    }
+
+    .top_banner .container .detail h2 {
+        font-size: 32px; /* Reduce font size for smaller screens */
+        margin-right: 0; /* Remove right margin */
+        margin-bottom: 15px; /* Adjust bottom margin */
+    }
+
+    .top_banner .container .detail .link {
+        padding: 8px 16px; /* Adjust padding for smaller screens */
+        font-size: 14px; /* Reduce font size for smaller screens */
+    }
+}
+@media (max-width: 768px) {
+    .top_banner .container img {
+        width: 100%; /* Make images responsive */
+        max-width: 300px; /* Limit image size */
+        margin-top: 20px; /* Add spacing above the image */
+    }
+}
+/* -----------------------product ----------------------- */
+
+.product_type {
+    padding: 20px 100px;
+    width: 100%;
+}
+
+.product_type .container {
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.product_type .container .box {
+    padding: 20px;
+}
+
+.product_type .container .box .img_box {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: #f0f1f4;
+    overflow: hidden;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product_type .container .box .img_box img {
+    width: 90%;
+    height: 90%;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.product_type .container .box .img_box:hover img {
+    transform: scale(1.2);
+}
+
+.product_type .container .box .details p {
+    text-align: center;
+    margin-top: 10px;
+    color: #696c6d;
+    font-weight: 800;
+}
+@media (max-width: 768px) {
+    .product_type {
+        padding: 20px 30px; /* Reduce padding for smaller screens */
+    }
+
+    .product_type .container {
+        justify-content: center; /* Center-align boxes */
+    }
+
+    .product_type .container .box {
+        padding: 15px; /* Reduce padding for smaller screens */
+        width: 50%; /* Make each box take up half the width */
+        text-align: center; /* Center-align content */
+    }
+
+    .product_type .container .box .img_box {
+        width: 180px; /* Reduce image box size */
+        height: 180px; /* Reduce image box size */
+        margin: 0 auto; /* Center-align the image box */
+    }
+
+    .product_type .container .box .img_box img {
+        width: 100%; /* Make images fill the container */
+        height: 100%; /* Make images fill the container */
+    }
+
+    .product_type .container .box .details p {
+        font-size: 14px; /* Reduce font size for smaller screens */
+    }
+}
+/* ------------------------------------------------------------------------ */
+
+.about {
+    padding: 20px 100px;
+    width: 100%;
+}
+
+.about .container {
+    display: flex;
+    max-width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.about .container .box {
+    display: flex;
+    justify-content: space-between;
+    background: #ebf1f3;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.about .container .box .icon {
+    margin-right: 10px;
+    color: #495f73;
+    font-size: 33px;
+
+}
+
+.about .container .box .detail h3 {
+    font-family: sans-serif;
+}
+
+.about .container .box .detail p {
+    color: rgb(114, 116, 117);
+
+}
+
+@media (max-width:780px) {
+    .about .container {
+        flex-direction: column;
+    }
+    .about .container .box {
+        margin-top: 10px;
+    }
+}
+@media (max-width: 780px) {
+    .about {
+        padding: 20px 30px; /* Reduce padding for smaller screens */
+    }
+
+    .about .container {
+        flex-direction: column; /* Stack boxes vertically */
+    }
+
+    .about .container .box {
+        margin-top: 15px; /* Add spacing between stacked boxes */
+        flex-direction: column; /* Stack icon and detail vertically */
+        align-items: center; /* Center-align content */
+        text-align: center; /* Center-align text */
+    }
+
+    .about .container .box .icon {
+        margin-right: 0; /* Remove right margin */
+        margin-bottom: 10px; /* Add spacing below the icon */
+    }
+
+    .about .container .box .detail h3 {
+        font-size: 20px; /* Reduce heading font size */
+    }
+
+    .about .container .box .detail p {
+        font-size: 14px; /* Reduce paragraph font size */
+    }
+}
+
+/* Additional Media Query for Very Small Screens (e.g., 480px) */
+@media (max-width: 480px) {
+    .about {
+        padding: 20px 15px; /* Further reduce padding for very small screens */
+    }
+
+    .about .container .box {
+        padding: 15px; /* Reduce padding inside the box */
+    }
+
+    .about .container .box .icon {
+        font-size: 28px; /* Further reduce icon size */
+    }
+
+    .about .container .box .detail h3 {
+        font-size: 18px; /* Further reduce heading font size */
+    }
+
+    .about .container .box .detail p {
+        font-size: 12px; /* Further reduce paragraph font size */
+    }
+}
+/* ------------------------------------top product----------------------------------- */
+
+.product {
+    margin-top: 20px;
+    padding: 20px 100px;
+    width: 100%;
+}
+
+.product h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.product .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.product .container .box {
+    width: 290px;
+    height: 390px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    overflow: hidden;
+    border: 1px solid rgb(222, 217, 217);
+    margin-bottom: 10px;
+    transition: all 0.3s;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.product .container .box:hover {
+    box-shadow: rgb(54, 53, 53) 0px 2px 6px;
+}
+
+.product .container .box .img_box {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #696c6d;
+}
+
+.product .container .box .img_box img {
+    width: 300px;
+    height: 260px;
+    margin-right: 50px;
+}
+
+.product .container .box .img_box .icon {
+    position: relative;
+    z-index: 1;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.4s;
+}
+
+.product .container .box .img_box:hover .icon {
+    transform: translateX(-110px);
+}
+
+.product .container .box .img_box .icon li {
+    list-style: none;
+    padding: 10px 10px;
+    color: #353738;
+    box-shadow: rgb(54, 53, 53) 0px 2px 6px;
+    background: #fff;
+    transition: all 0.5s;
+    font-size: 18px;
+}
+
+.product .container .box .img_box .icon li:hover {
+    background: #495f73;
+    color: #fff;
+}
+
+.product .container .box .detail {
+    margin-top: 10px;
+}
+
+.product .container .box .detail p {
+    color: #696c6d;
+    font-size: 16px;
+}
+
+.product .container .box .detail h3 {
+    color: #100f0f;
+    transition: all 0.5s;
+    margin-top: 5px;
+
+}
+
+.product .container .box:hover .detail h3 {
+    color: #495f73;
+
+}
+
+.product .container .box .detail h4 {
+    margin-top: 5px;
+    color: #495f73;
+}
+@media (max-width: 768px) {
+    .product {
+        padding: 20px 30px; /* Reduce padding for smaller screens */
+    }
+
+    .product h1 {
+        font-size: 32px; /* Reduce heading font size */
+        text-align: center; /* Center-align heading */
+    }
+
+    .product .container {
+        justify-content: center; /* Center-align boxes */
+    }
+
+    .product .container .box {
+        width: 100%; /* Make each box take up full width */
+        height: auto; /* Allow height to adjust based on content */
+        padding: 15px; /* Reduce padding for smaller screens */
+        margin-bottom: 20px; /* Add spacing between boxes */
+    }
+
+    .product .container .box .img_box {
+        flex-direction: column; /* Stack image and icon vertically */
+        align-items: center; /* Center-align items */
+        border-bottom: none; /* Remove border for better spacing */
+    }
+
+    .product .container .box .img_box img {
+        width: 100%; /* Make image responsive */
+        height: auto; /* Allow height to adjust based on width */
+        margin-right: 0; /* Remove right margin */
+    }
+
+    .product .container .box .img_box .icon {
+        position: static; /* Reset position for smaller screens */
+        transform: none; /* Disable hover effect */
+        flex-direction: row; /* Display icons horizontally */
+        margin-top: 10px; /* Add spacing above icons */
+    }
+
+    .product .container .box .img_box .icon li {
+        margin: 0 5px; /* Add spacing between icons */
+        font-size: 16px; /* Reduce icon font size */
+    }
+
+    .product .container .box .detail {
+        text-align: center; /* Center-align text */
+    }
+
+    .product .container .box .detail p {
+        font-size: 14px; /* Reduce paragraph font size */
+    }
+
+    .product .container .box .detail h3 {
+        font-size: 18px; /* Reduce heading font size */
+    }
+
+    .product .container .box .detail h4 {
+        font-size: 16px; /* Reduce subheading font size */
+    }
+}
+/* ------------------------------------------------------------------ */
+.banner {
+    padding: 20px 80px;
+    width: 100%;
+}
+
+.banner .container {
+    padding: 20px 30px;
+    background: #03d7fc;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner .container .detail {
+    margin-top: 8%;
+    margin-left: 20px;
+}
+
+.banner .container .detail h4 {
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.banner .container .detail h3 {
+    margin-top: 10px;
+    font-size: 42px;
+    margin-right: 20%;
+    letter-spacing: 1px;
+    color: #fff;
+}
+
+.banner .container .detail p {
+    margin-top: 20px;
+    color: #fff;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.banner .container .detail .link {
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    color:#fff;
+    background-color: black;
+    transition: all 0.5s;
+    margin-top: 10px;
+}
+.banner .container .detail .link:hover {
+    background-color: #fff;
+    color: black;
+}
+@media (max-width: 768px) {
+    .banner {
+        padding: 20px 30px; /* Reduce padding for smaller screens */
+    }
+
+    .banner .container {
+        flex-direction: column; /* Stack items vertically */
+        align-items: center; /* Center-align items */
+        text-align: center; /* Center-align text */
+        padding: 20px; /* Reduce padding inside the container */
+    }
+
+    .banner .container .detail {
+        margin-top: 0; /* Remove top margin */
+        margin-left: 0; /* Remove left margin */
+    }
+
+    .banner .container .detail h4 {
+        font-size: 12px; /* Reduce font size for smaller screens */
+    }
+
+    .banner .container .detail h3 {
+        font-size: 28px; /* Reduce font size for smaller screens */
+        margin-right: 0; /* Remove right margin */
+        margin-top: 5px; /* Adjust top margin */
+    }
+
+    .banner .container .detail p {
+        font-size: 24px; /* Reduce font size for smaller screens */
+        margin-top: 10px; /* Adjust top margin */
+        margin-bottom: 15px; /* Adjust bottom margin */
+    }
+
+    .banner .container .detail .link {
+        padding: 8px 16px; /* Adjust padding for smaller screens */
+        font-size: 14px; /* Reduce font size for smaller screens */
+    }
+}
+@media (max-width: 768px) {
+    .banner .container img {
+        width: 100%; /* Make images responsive */
+        max-width: 300px; /* Limit image size */
+        margin-top: 20px; /* Add spacing above the image */
+    }
+}
+/* --------------------------------------------------------- */
+.product_detail {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.25);
+  position: fixed;
+}
+
+.product_detail .contianer {
+   
+    width: 900px;
+    height: 440px;
+    background: #fff;
+    padding: 10px 30px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0 5px 5px;
+}
+
+.product_detail .contianer .closebtn {
+    margin-left: 98%;
+    border: none;
+    outline: none;
+    background: #fff;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.product_detail .contianer .Prductbox {
+    max-width: 100%;
+    display: flex;
+    padding: 10px 20px;
+    height: 100%;
+}
+
+.product_detail .contianer .Prductbox .img-box {
+    width: 600px;
+    height: 310px;
+    background: rgba(0, 0, 0, 0.02);   
+    padding: 10px;  
+    border-radius: 10px;      
+}
+
+.product_detail .contianer .Prductbox .img-box img {
+    width: 100%;
+    height: 100%;
+}
+.product_detail .contianer .Prductbox .detail {
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+.product_detail .contianer .Prductbox .detail h4 {
+    font-size: 15px;
+    color: gray;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.product_detail .contianer .Prductbox .detail h2 {
+     font-size: 30px;
+     font-family: sans-serif;
+     /* letter-spacing: 1px; */
+     word-spacing: 1px;
+     margin-bottom: 5px;
+}
+.product_detail .contianer .Prductbox .detail p {
+    font-family: system-ui;
+    margin: 10px 0;
+}
+
+.product_detail .contianer .Prductbox .detail h3 {
+    font-family: "Goudy Bookletter 1911", sans-serif;
+    margin: 10px 0px;
+    font-size: 28px;
+}
+.product_detail .contianer .Prductbox .detail  .Addc {
+   border: none;
+   outline: none;
+   padding: 10px 25px;
+   font-size: 20px;
+   cursor: pointer; 
+   background: #404242;
+   border-radius: 10px;
+   color: #fff;
+   transition: all 0.2s;
+}
+
+.product_detail .contianer .Prductbox .detail  .Addc:hover {
+    color:  #eff7f7;
+    background: #09b7de;
+}
+@media (max-width: 768px) {
+    .product_detail {
+        padding: 20px; /* Add padding for smaller screens */
+    }
+
+    .product_detail .contianer {
+        width: 90%; /* Make container responsive */
+        height: auto; /* Allow height to adjust based on content */
+        padding: 20px; /* Adjust padding for smaller screens */
+    }
+
+    .product_detail .contianer .closebtn {
+        margin-left: 95%; /* Adjust close button position */
+        font-size: 20px; /* Reduce close button size */
+    }
+
+    .product_detail .contianer .Prductbox {
+        flex-direction: column; /* Stack image and details vertically */
+        padding: 10px; /* Adjust padding for smaller screens */
+    }
+
+    .product_detail .contianer .Prductbox .img-box {
+        width: 100%; /* Make image box responsive */
+        height: auto; /* Allow height to adjust based on image */
+        margin-bottom: 20px; /* Add spacing below the image */
+    }
+
+    .product_detail .contianer .Prductbox .detail {
+        margin-left: 0; /* Remove left margin */
+        text-align: center; /* Center-align text */
+    }
+
+    .product_detail .contianer .Prductbox .detail h4 {
+        font-size: 14px; /* Reduce font size for smaller screens */
+    }
+
+    .product_detail .contianer .Prductbox .detail h2 {
+        font-size: 24px; /* Reduce font size for smaller screens */
+    }
+
+    .product_detail .contianer .Prductbox .detail p {
+        font-size: 14px; /* Reduce font size for smaller screens */
+    }
+
+    .product_detail .contianer .Prductbox .detail h3 {
+        font-size: 22px; /* Reduce font size for smaller screens */
+    }
+
+    .product_detail .contianer .Prductbox .detail .Addc {
+        padding: 8px 20px; /* Adjust button padding */
+        font-size: 16px; /* Reduce button font size */
+    }
+}

@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.product {
+    padding: 30px 40px;
+    width: 100%;
+}
+
+.product h2 {
+    font-size: 45px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #010f1c;
+}
+
+.product p {
+    margin-top: 20px;
+    color: gray;
+}
+
+.container {
+    margin-top: 20px;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.product .container .filter {
+    padding: 20px 30px;
+    /* background-color:red; */
+}
+
+.product .container .filter .categories h3 {
+    color: #010f1c;
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.product .container .filter .categories ul {
+    margin-top: 10px;
+}
+
+.product .container .filter .categories ul li {
+    list-style: none;
+    padding: 10px;
+    cursor: pointer;
+    color: #010f1c;
+}
+
+.product .container .productBox {
+    /* margin-right: 20%; */
+    width: 85%;
+    /* background-color: rebeccapurple; */
+}
+
+.product .container .productBox .contant {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.product_detail {
+    padding: 40px 40px;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    /* background-color: rgba(0, 0, 0, 0.25); */
+    z-index: 2;
+    margin-top: -20%;
+}
+
+.product_detail .contianer {
+    width: 900px;
+    height: 420px;
+    background: #fff;
+    padding: 10px 30px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0 5px 5px;
+}
+
+.product_detail .contianer .closebtn {
+    margin-left: 98%;
+    border: none;
+    outline: none;
+    background: #fff;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.product_detail .contianer .Prductbox {
+    max-width: 100%;
+    display: flex;
+    padding: 10px 20px;
+}
+
+.product_detail .contianer .Prductbox .img-box {
+    width: 600px;
+    height: 310px;
+    background: rgba(0, 0, 0, 0.1);   
+    padding: 10px;  
+    border-radius: 10px;      
+}
+
+.product_detail .contianer .Prductbox .img-box img {
+    width: 100%;
+    height: 100%;
+}
+.product_detail .contianer .Prductbox .detail {
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+.product_detail .contianer .Prductbox .detail h4 {
+    font-size: 15px;
+    color: gray;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.product_detail .contianer .Prductbox .detail h2 {
+     font-size: 30px;
+     font-family: sans-serif;
+     /* letter-spacing: 1px; */
+     word-spacing: 1px;
+     margin-bottom: 5px;
+}
+.product_detail .contianer .Prductbox .detail p {
+    font-family: system-ui;
+    margin: 10px 0;
+}
+
+.product_detail .contianer .Prductbox .detail h3 {
+    font-family: "Goudy Bookletter 1911", sans-serif;
+    margin: 10px 0px;
+    font-size: 28px;
+}
+.product_detail .contianer .Prductbox .detail  .Addc {
+   border: none;
+   outline: none;
+   padding: 10px 25px;
+   font-size: 20px;
+   cursor: pointer; 
+   background: #404242;
+   border-radius: 10px;
+   color: #fff;
+   transition: all 0.2s;
+}
+
+.product_detail .contianer .Prductbox .detail  .Addc:hover {
+    color:  #eff7f7;
+    background: #09b7de;
+}
+@media (max-width: 768px) {
+    .product {
+        padding: 20px 30px; /* Reduce padding for smaller screens */
+    }
+
+    .product h2 {
+        font-size: 32px; /* Reduce heading font size */
+        text-align: center; /* Center-align heading */
+    }
+
+    .product p {
+        text-align: center; /* Center-align paragraph */
+    }
+
+    .container {
+        flex-direction: column; /* Stack filter and productBox vertically */
+        align-items: center; /* Center-align items */
+    }
+
+    .product .container .filter {
+        width: 100%; /* Make filter section full width */
+        padding: 20px; /* Adjust padding */
+        text-align: center; /* Center-align filter content */
+    }
+
+    .product .container .filter .categories ul {
+        display: flex; /* Display categories horizontally */
+        flex-wrap: wrap; /* Allow wrapping for smaller screens */
+        justify-content: center; /* Center-align categories */
+    }
+
+    .product .container .filter .categories ul li {
+        margin: 5px; /* Add spacing between categories */
+    }
+
+    .product .container .productBox {
+        width: 100%; /* Make productBox full width */
+    }
+
+    .product .container .productBox .contant {
+        justify-content: center; /* Center-align product items */
+    }
+
+    /* Product Detail Modal */
+    .product_detail {
+        padding: 20px; /* Reduce padding for smaller screens */
+        margin-top: -10%; /* Adjust modal position */
+    }
+
+    .product_detail .contianer {
+        width: 90%; /* Make container responsive */
+        height: auto; /* Allow height to adjust based on content */
+        padding: 20px; /* Adjust padding for smaller screens */
+    }
+
+    .product_detail .contianer .closebtn {
+        margin-left: 95%; /* Adjust close button position */
+        font-size: 20px; /* Reduce close button size */
+    }
+
+    .product_detail .contianer .Prductbox {
+        flex-direction: column; /* Stack image and details vertically */
+        padding: 10px; /* Adjust padding for smaller screens */
+    }
+
+    .product_detail .contianer .Prductbox .img-box {
+        width: 100%; /* Make image box responsive */
+        height: auto; /* Allow height to adjust based on image */
+        margin-bottom: 20px; /* Add spacing below the image */
+    }
+
+    .product_detail .contianer .Prductbox .detail {
+        margin-left: 0; /* Remove left margin */
+        text-align: center; /* Center-align text */
+    }
+
+    .product_detail .contianer .Prductbox .detail h4 {
+        font-size: 14px; /* Reduce font size for smaller screens */
+    }
+
+    .product_detail .contianer .Prductbox .detail h2 {
+        font-size: 24px; /* Reduce font size for smaller screens */
+    }
+
+    .product_detail .contianer .Prductbox .detail p {
+        font-size: 14px; /* Reduce font size for smaller screens */
+    }
+
+    .product_detail .contianer .Prductbox .detail h3 {
+        font-size: 22px; /* Reduce font size for smaller screens */
+    }
+
+    .product_detail .contianer .Prductbox .detail .Addc {
+        padding: 8px 20px; /* Adjust button padding */
+        font-size: 16px; /* Reduce button font size */
+    }
+}

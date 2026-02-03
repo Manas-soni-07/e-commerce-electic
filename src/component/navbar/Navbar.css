@@ -1,0 +1,252 @@
+.free {
+    padding: 0px 30px;
+    width: 100%;
+    background: #495f73;
+    display: flex;
+    align-items: center;
+}
+
+.free .icon {
+    color: #79f1d5;
+    margin-top: 5px;
+    font-size: 30px;
+}
+
+.free p {
+    color: #fff;
+    margin-left: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    word-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+    .free {
+        padding: 0px 15px; /* Reduce padding for smaller screens */
+        text-align: center; /* Center-align text */
+    }
+
+    .free .icon {
+        font-size: 24px; /* Reduce icon size */
+    }
+
+    .free p {
+        margin-left: 10; /* Remove left margin */
+        margin-top: 5px; /* Add top margin for spacing */
+        font-size: 14px; /* Reduce font size */
+    }
+}
+
+/* ---------------------------------- logo ---------------------------- */
+
+.main-header {
+    padding: 10px 50px;
+    width: 100%;
+    border-bottom: 2px solid #010f1c;
+    /* background-color: #3211b4; */
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.container span {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.main-header .container .search_box {
+    margin-right: 50px;
+}
+
+.main-header .container .search_box input {
+    outline: none;
+    padding: 10px 15px;
+    border: 3px solid #495f73;
+    width: 300px;
+    color: black;
+    border-radius: 10px 0 0 10px;
+}
+
+.main-header .container .search_box button {
+    background: #495f73;
+    outline: none;
+    padding: 10px 20px;
+    border: 3px solid #495f73;
+    color: #f3f2f7;
+    cursor: pointer;
+    border-radius: 0px 10px 10px 0;
+}
+
+.main-header .container .icon {
+    display: flex;
+    margin-right: 50px;
+}
+
+.main-header .container .icon .account {
+    display: flex;
+    margin-right: 30px;
+}
+
+.main-header .container .icon .account .user_icon {
+    margin-right: 10px;
+    font-size: 22px;
+    color:#495f73;
+    cursor: pointer;
+}
+
+.main-header .container .icon .second_icon {
+    display: flex;
+}
+
+.main-header .container .icon p {
+    margin-right: 5px;
+    margin-top: 2px;
+}
+
+.main-header .container .icon .second_icon .link {
+    margin-right: 10px;
+    font-size: 21px;
+    cursor: pointer;
+    color:#495f73;
+}
+
+@media (max-width: 768px) {
+    .main-header {
+        padding: 10px 20px; /* Reduce padding for smaller screens */
+        text-align: center;
+    }
+
+    .main-header .container {
+        flex-direction: column; /* Stack items vertically */
+        align-items: center; /* Center-align items */
+    }
+
+    .container span {
+        font-size: 24px; /* Reduce font size for the header text */
+        margin-bottom: 10px; /* Add spacing below the header text */
+    }
+
+    .main-header .container .search_box {
+        margin-right: 0; /* Remove right margin */
+        margin-bottom: 15px; /* Add spacing below the search box */
+        width: 100%; /* Make the search box full width */
+    }
+
+    .main-header .container .search_box input {
+        width: calc(100% - 100px); /* Adjust input width to fit the screen */
+        border-radius: 10px; /* Apply border radius to all sides */
+    }
+
+    .main-header .container .search_box button {
+        border-radius: 10px; /* Apply border radius to all sides */
+        margin-top: 10px; /* Add spacing above the button */
+        width: 50%; /* Make the button full width */
+    }
+
+    .main-header .container .icon {
+        margin-right: 0; /* Remove right margin */
+        flex-direction: column; /* Stack icon items vertically */
+        align-items: center; /* Center-align icon items */
+    }
+
+    .main-header .container .icon .account {
+        margin-right: 0; /* Remove right margin */
+        margin-bottom: 10px; /* Add spacing below the account section */
+    }
+
+    .main-header .container .icon .second_icon {
+        flex-direction: column; /* Stack second icon items vertically */
+        align-items: center; /* Center-align second icon items */
+    }
+
+    .main-header .container .icon p {
+        margin-right: 0; /* Remove right margin */
+        margin-bottom: 5px; /* Add spacing below the text */
+    }
+
+    .main-header .container .icon .second_icon .link {
+        margin-right: 0; /* Remove right margin */
+        margin-bottom: 10px; /* Add spacing below the icon */
+    }
+}
+/* ----------------------------- links ---------------------------------------- */
+
+.header {
+    padding: 20px 30px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+}
+
+.header .container .nav ul {
+    display: flex;
+}
+
+.header .container .nav ul li {
+    margin-left: 20px;
+    list-style: none;
+}
+
+.header .container .nav ul li .link {
+    color: #010f1c;
+    font-size: 19px;
+    font-weight: 550;
+    transition: 0.3s;
+}
+
+.header .container .nav ul li .link:hover {
+    color: #495f73;
+}
+
+.header .container .auth button {
+    font-size: 25px;
+    margin-right: 20px;
+    cursor: pointer;
+    padding: 3px;
+}
+@media (max-width: 768px) {
+    .header {
+        padding: 15px 20px; /* Reduce padding for smaller screens */
+    }
+
+    .header .container {
+        flex-direction: column; /* Stack items vertically */
+        align-items: center; /* Center-align items */
+    }
+
+    .header .container .nav ul {
+        flex-direction: column; /* Stack navigation items vertically */
+        align-items: center; /* Center-align navigation items */
+        padding: 0; /* Remove default padding */
+        margin-top: 10px; /* Add spacing above the navigation */
+    }
+
+    .header .container .nav ul li {
+        margin-left: 0; /* Remove left margin */
+        margin-bottom: 10px; /* Add spacing below each navigation item */
+    }
+
+    .header .container .nav ul li .link {
+        font-size: 16px; /* Reduce font size for smaller screens */
+    }
+
+    .header .container .auth {
+        margin-top: 15px; /* Add spacing above the auth buttons */
+        display: flex;
+        flex-direction: column; /* Stack buttons vertically */
+        align-items: center; /* Center-align buttons */
+    }
+
+    .header .container .auth button {
+        font-size: 18px; /* Reduce font size for smaller screens */
+        margin-right: 0; /* Remove right margin */
+        margin-bottom: 10px; /* Add spacing below each button */
+        padding: 5px 10px; /* Adjust padding for better touch interaction */
+    }
+}
